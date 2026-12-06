@@ -1,13 +1,13 @@
 pkgbase = iwlwifi-dkms
-	pkgdesc = Intel wireless chips driver from linux (7.3.6) with patch for lar_disable and force_mcc parameter 5GHz band support
-	pkgver = 7.3.6
+	pkgdesc = Intel wireless chips driver from linux (7.3.7) with patch for lar_disable and force_mcc parameter 5GHz band support
+	pkgver = 7.3.7
 	pkgrel = 1
 	url = https://wireless.wiki.kernel.org/en/users/drivers/iwlwifi
 	arch = any
 	license = GPL-2.0-only
 	depends = dkms
 	options = !strip
-	source = iwlwifi-v7.3.6.tar.gz
+	source = iwlwifi-v7.3.7.tar.gz
 	source = dkms.conf
 	source = 0001-iwlwifi-add-lar_disable.patch
 	source = 0002-iwlwifi-nvm-unlock-6ghz-and-relax-channel-flags.patch
