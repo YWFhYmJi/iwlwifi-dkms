@@ -4,7 +4,7 @@
 
 _srcname=iwlwifi
 pkgname=${_srcname}-dkms
-pkgver=7.3.7
+pkgver=7.3.8
 pkgrel=1
 pkgdesc="Intel wireless chips driver from linux ($pkgver) with patch for lar_disable and force_mcc parameter 5GHz band support"
 arch=('any')
@@ -16,7 +16,7 @@ source=("iwlwifi-v${pkgver}.tar.gz"
         "0001-iwlwifi-add-lar_disable.patch"
         "0002-iwlwifi-nvm-unlock-6ghz-and-relax-channel-flags.patch"
         "0003-iwlwifi-add-force_mcc.patch")
-sha256sums=('cba0b9c9b663947fe9783be81283374c3a46fc9e0117cf420d6b9b1e32cca16f'
+sha256sums=('1879ce20169c8f0338e8ad24f212140f95f053f6ec9a5c4622da3046be7dda28'
             'f17ed01e8bfb36dfbf62982a29ad87b5c4ac86d8a5b2fb33716f844c3ff12824'
             'da2ab52ccdef2b93088c9e0c56bc1c166bf748d021b529cb2af2ff6c5d9e85cc'
             '96f91b3ff8d5caafe4939cb22bb455d34d107d08e14cf3af6dbb47ef70553732'
