@@ -4,7 +4,7 @@
 
 _srcname=iwlwifi
 pkgname=${_srcname}-dkms
-pkgver=7.3.8
+pkgver=7.3.9
 pkgrel=1
 pkgdesc="Intel wireless chips driver from linux ($pkgver) with patch for lar_disable and force_mcc parameter 5GHz band support"
 arch=('any')
